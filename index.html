@@ -97,8 +97,8 @@ tr+tr{border-top:1px solid #E3E4E1}
 </div>
 <div class="rows">
 <div class="row"><span>주요 화면</span><p>대시보드(먼저 볼 설비, 설비 6대 상태, 실시간 알람 토스트), 설비 상세 추이 차트(한계선·통계 평균선·알람 구간·결측 표시), 트렌드 비교, 정비 이력 검색, AI 진단, 보고서</p></div>
-<div class="row"><span>일하는 방식</span><p>팀 용어집, Given/When/Then 인수조건을 담은 기능 명세, OpenAPI 계약을 별도 레포로 관리하고 FE 타입을 계약에서 생성. BE 없이도 실제 설비 데이터를 재생하는 목(mock) 모드로 화면 흐름 시연</p></div>
-<div class="row"><span>내 역할</span><p>React 19 · TypeScript · TanStack Query · Tailwind · ECharts로 모니터링 화면 개발 (FE 레포 커밋 397건 중 142건, 팀 내 최다). 팀 공용 CI 레포를 만들어 Python·Node 린트·테스트, Docker 빌드 검증, PR 제목 검사 워크플로를 BE·FE가 재사용하도록 구성. gitleaks 시크릿 스캔과 Dependabot 적용</p></div>
+<div class="row"><span>일하는 방식</span><p>팀 용어집, Given/When/Then 인수조건을 담은 기능 명세, OpenAPI 계약을 별도 레포로 관리하고 FE 타입을 계약에서 생성</p></div>
+<div class="row"><span>내 역할</span><p>React 19 · TypeScript · TanStack Query · Tailwind · ECharts로 모니터링 화면 개발. 팀 공용 CI 레포를 만들어 Python·Node 린트·테스트, Docker 빌드 검증, PR 제목 검사 워크플로를 BE·FE가 재사용하도록 구성. gitleaks 시크릿 스캔과 Dependabot 적용</p></div>
 <div class="row"><span>성과</span><p>main 머지부터 배포까지 자동화: self-hosted runner가 이미지를 ECR에 올리고 EKS에 반영. 이미지 태그를 커밋 해시로 고정해 덮어쓰기를 막고, 매니페스트 레포 변경도 자동 적용</p></div>
 </div>
 <div class="chips"><span>React</span><span>TypeScript</span><span>TanStack Query</span><span>ECharts</span><span>RAG</span><span>Docker</span><span>GitHub Actions</span><span>AWS EKS · ECR</span><span>Kubernetes</span></div>
@@ -153,8 +153,8 @@ tr+tr{border-top:1px solid #E3E4E1}
 <tr><th scope="row">BACKEND</th><td>Python, FastAPI, Spring</td></tr>
 <tr><th scope="row">FRONTEND</th><td>TypeScript, React, Next.js, Vue, Tauri, Electron</td></tr>
 <tr><th scope="row">DATA</th><td>PostgreSQL, SQLite, scikit-learn, XGBoost, LightGBM</td></tr>
-<tr><th scope="row">DEVOPS</th><td>Docker, GitHub Actions, AWS EKS · ECR, Kubernetes, Argo CD, gitleaks</td></tr>
-<tr><th scope="row">ALGORITHM</th><td>C++ (자체 템플릿 라이브러리 운용)</td></tr>
+<tr><th scope="row">DEVOPS</th><td>Docker, GitHub Actions, AWS EKS · ECR, Kubernetes, gitleaks</td></tr>
+<tr><th scope="row">ALGORITHM</th><td>C++</td></tr>
 </tbody>
 </table>
 </div>
@@ -185,7 +185,6 @@ tr+tr{border-top:1px solid #E3E4E1}
 </section>
 
 <footer style="border-top: 1px solid #E3E4E1; padding-top: 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center">
-<p style="font-size: 1.25rem; font-weight: 600">부스에서 나눈 이야기, 이어서 하고 싶습니다.</p>
 <a class="mono" href="https://github.com/InwooLeeme" style="font-size: 15px; color: #1F4FD8">github.com/InwooLeeme</a>
 </footer>
 
