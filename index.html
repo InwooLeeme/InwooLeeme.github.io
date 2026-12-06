@@ -9,19 +9,51 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0}
+body{margin:0;background:#FAFAF8;color:#15171C;font-family:'IBM Plex Sans KR',sans-serif;word-break:keep-all}
 html{scroll-behavior:smooth}
 a{color:#15171C}a:hover{color:#1F4FD8}
 h1,h2,h3,p,ul{margin:0}
-@media (max-width:640px){h1{font-size:2.1rem!important} article{padding:24px!important}}
+.wrap{max-width:1120px;margin:0 auto;padding:40px 24px 96px;display:flex;flex-direction:column;gap:88px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:8px;border:1px solid #C9CBC6;text-decoration:none;font-weight:500}
+.btn.primary{background:#15171C;color:#FFFFFF;border-color:#15171C}
+.btn.primary:hover{background:#1F4FD8;border-color:#1F4FD8;color:#FFFFFF}
+.stats{display:flex;flex-wrap:wrap;gap:16px}
+.stat{flex:1 1 220px;background:#FFFFFF;border:1px solid #E3E4E1;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.stat b{font-size:1.75rem;line-height:1.3;color:#1F4FD8}
+.stat p{font-size:15px;color:#4B515C;line-height:1.6}
+.card{background:#FFFFFF;border:1px solid #E3E4E1;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:24px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px;color:#555B66}
+.meta .no{color:#1F4FD8}
+.card h3{font-size:1.625rem;font-weight:700}
+.lead{font-size:1.0625rem;line-height:1.7;color:#4B515C;margin-top:12px}
+.rows{border-top:1px solid #E3E4E1}
+.row{display:flex;flex-wrap:wrap;gap:8px 24px;padding:16px 0;border-bottom:1px solid #E3E4E1}
+.row:last-child{border-bottom:0}
+.row>span{flex:0 0 96px;font-family:'IBM Plex Mono',monospace;font-size:13px;color:#555B66;padding-top:3px}
+.row>p{flex:1 1 480px;line-height:1.7}
+.chips{display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
+.chips span{padding:4px 10px;border-radius:999px;background:#EEF2FD;color:#1A3FAE}
+.links{display:flex;flex-wrap:wrap;gap:16px;font-size:15px}
+.mini{display:flex;flex-wrap:wrap;gap:16px}
+.mini>div{flex:1 1 300px;border:1px solid #E3E4E1;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.mini b{font-weight:600}
+.mini p{font-size:15px;line-height:1.7;color:#4B515C}
+h2{font-size:1.5rem;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;padding:16px 24px;width:140px;font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:500;color:#555B66;vertical-align:top}
+td{padding:16px 24px;line-height:1.6}
+tr+tr{border-top:1px solid #E3E4E1}
+.list{display:flex;flex-direction:column;gap:12px;font-size:15px;line-height:1.6}
+.list .d{color:#555B66;font-family:'IBM Plex Mono',monospace;font-size:13px;margin-right:8px}
+@media (max-width:640px){h1{font-size:2.1rem!important}.card{padding:24px}th{width:96px;padding:14px 16px}td{padding:14px 16px}}
 </style>
 </head>
 <body>
-<div style="background: #FAFAF8; color: #15171C; font-family: 'IBM Plex Sans KR', sans-serif; min-height: 100vh; word-break: keep-all">
-<div style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 96px; display: flex; flex-direction: column; gap: 88px">
+<div class="wrap">
 
 <header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 20px; border-bottom: 1px solid #E3E4E1">
-<span style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.08em">INWOO LEE / PORTFOLIO</span>
+<span class="mono" style="font-size: 14px; letter-spacing: 0.08em">INWOO LEE / PORTFOLIO</span>
 <nav style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px">
 <a href="#projects" style="text-decoration: none">프로젝트</a>
 <a href="#stack" style="text-decoration: none">기술</a>
@@ -31,125 +63,99 @@ h1,h2,h3,p,ul{margin:0}
 
 <section style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end">
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<p style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.08em; color: #1F4FD8">AI AGENT · AI SW ENGINEER</p>
+<p class="mono" style="font-size: 14px; letter-spacing: 0.08em; color: #1F4FD8">AI AGENT · AI SW ENGINEER</p>
 <h1 style="font-size: 3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.02em">알고리즘으로 단련한 문제 해결력으로<br>AI 에이전트를 설계합니다</h1>
-<p style="font-size: 1.125rem; line-height: 1.75; color: #4B515C; max-width: 640px">7년간 1,300일 넘게 알고리즘 문제를 풀고, 대회 문제를 직접 출제·운영해 왔습니다. 지금은 LangGraph와 MCP로 실제 업무를 돕는 에이전트와, 그 에이전트가 동작할 서비스와 배포 환경을 함께 만들고 있습니다.</p>
+<p style="font-size: 1.125rem; line-height: 1.75; color: #4B515C; max-width: 640px">7년간 1,300일 넘게 알고리즘 문제를 풀고, 대회 문제를 직접 출제·운영해 왔습니다. 지금은 MCP와 LLM 에이전트로 실제 작업을 수행하는 시스템과, 그 시스템이 돌아갈 서비스·배포 환경을 함께 만들고 있습니다.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
-<a href="mailto:you@example.com" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 8px; background: #15171C; color: #FFFFFF; text-decoration: none; font-weight: 500">이메일 <span style="margin-left: 8px; opacity: 0.7">[이메일 주소]</span></a>
-<a href="https://github.com/InwooLeeme" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 8px; border: 1px solid #C9CBC6; text-decoration: none; font-weight: 500">GitHub</a>
-<a href="https://example.com" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 8px; border: 1px solid #C9CBC6; text-decoration: none; font-weight: 500">기술 블로그</a>
+<a class="btn primary" href="https://github.com/InwooLeeme">GitHub</a>
+<a class="btn" href="https://inwooleeme.vercel.app/">기술 블로그</a>
+<a class="btn" href="https://solved.ac/inwooleeme">solved.ac</a>
 </div>
 </div>
 <div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 12px">
-<img src="portfolio-qr.svg" alt="포트폴리오 QR 코드" width="180" height="180" style="border-radius: 12px; border: 1px solid #E3E4E1">
+<img src="portfolio-qr.svg" alt="포트폴리오 QR 코드" width="180" height="180" style="border-radius: 12px; border: 1px solid #E3E4E1; background: #FFFFFF">
 <p style="font-size: 20px; font-weight: 700">이인우</p>
-<p style="font-size: 14px; color: #555B66; line-height: 1.6">전북대학교 소프트웨어공학과<br>2026.08 졸업</p>
+<p style="font-size: 14px; color: #555B66; line-height: 1.6">전북대학교 소프트웨어공학과 졸업<br>SK SKALA 4기 (2026.12 수료 예정)</p>
 </div>
 </section>
 
-<section style="display: flex; flex-wrap: wrap; gap: 16px">
-<div style="flex: 1 1 220px; background: #FFFFFF; border: 1px solid #E3E4E1; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<p style="font-size: 2rem; font-weight: 700; color: #1F4FD8">1,300일+</p>
-<p style="font-size: 15px; color: #4B515C; line-height: 1.6">7년간 이어 온 알고리즘 문제 풀이 (AtCoder · Baekjoon)</p>
-</div>
-<div style="flex: 1 1 220px; background: #FFFFFF; border: 1px solid #E3E4E1; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<p style="font-size: 2rem; font-weight: 700; color: #1F4FD8">ICPC 금상급</p>
-<p style="font-size: 15px; color: #4B515C; line-height: 1.6"><span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[대회명·연도]</span></p>
-</div>
-<div style="flex: 1 1 220px; background: #FFFFFF; border: 1px solid #E3E4E1; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<p style="font-size: 2rem; font-weight: 700; color: #1F4FD8">한국정보기술학회 우수논문상</p>
-<p style="font-size: 15px; color: #4B515C; line-height: 1.6">대학생 논문 경진대회 — MCP 음성 비서</p>
-</div>
-<div style="flex: 1 1 220px; background: #FFFFFF; border: 1px solid #E3E4E1; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<p style="font-size: 2rem; font-weight: 700; color: #1F4FD8">출제·운영</p>
-<p style="font-size: 15px; color: #4B515C; line-height: 1.6">여러 해에 걸친 알고리즘 대회 문제 출제와 운영</p>
-</div>
+<section class="stats">
+<div class="stat"><b>1,300일+</b><p>7년간 이어 온 알고리즘 문제 풀이 (AtCoder · Baekjoon)</p></div>
+<div class="stat"><b>ICPC 교내 금상 2회</b><p>2024 · 2025 전북대 ICPC 경시대회</p></div>
+<div class="stat"><b>한국정보기술학회 우수논문상</b><p>2025 대학생논문경진대회 — MCP 기반 PC용 개인 음성 비서</p></div>
+<div class="stat"><b>약 350문제 출제</b><p>SKOJ 출제, JBNUPC 3년(2024–2026) 출제·운영</p></div>
 </section>
 
 <section id="projects" style="display: flex; flex-direction: column; gap: 32px">
-<h2 style="font-size: 2rem; font-weight: 700; letter-spacing: -0.01em">대표 프로젝트</h2>
+<h2 style="font-size: 2rem; letter-spacing: -0.01em">대표 프로젝트</h2>
 
-<article style="background: #FFFFFF; border: 1px solid #E3E4E1; border-radius: 16px; padding: 40px; display: flex; flex-direction: column; gap: 24px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: #555B66">
-<span style="font-family: 'IBM Plex Mono', monospace; color: #1F4FD8">01</span>
-<span>팀 프로젝트 · 6인</span><span>FE · Infra · DevOps 담당</span>
-<span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[기간]</span>
+<article class="card">
+<div class="meta"><span class="mono no">01</span><span>SKALA 4기 팀 프로젝트 · 6인</span><span>FE · Infra · DevOps 담당</span><span>2026.10 – 2026.12</span></div>
+<div>
+<h3>TMI — 회전기계 설비 AI 진단 에이전트</h3>
+<p class="lead">원심 압축기·펌프 같은 회전기계의 센서 값을 실시간으로 보여 주고, 알람과 AI 진단, 정비 이력 RAG 검색으로 운영자의 조치를 돕는 설비 모니터링 서비스</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<h3 style="font-size: 1.625rem; font-weight: 700">회전기계 설비 AI 진단 에이전트</h3>
-<p style="font-size: 1.0625rem; line-height: 1.7; color: #4B515C">공장 회전기계의 이상을 감지하고, 과거 정비 매뉴얼을 근거로 조치 우선순위를 자연어로 안내하는 설비 모니터링 에이전트</p>
+<div class="rows">
+<div class="row"><span>주요 화면</span><p>대시보드(먼저 볼 설비, 설비 6대 상태, 실시간 알람 토스트), 설비 상세 추이 차트(한계선·통계 평균선·알람 구간·결측 표시), 트렌드 비교, 정비 이력 검색, AI 진단, 보고서</p></div>
+<div class="row"><span>일하는 방식</span><p>팀 용어집, Given/When/Then 인수조건을 담은 기능 명세, OpenAPI 계약을 별도 레포로 관리하고 FE 타입을 계약에서 생성. BE 없이도 실제 설비 데이터를 재생하는 목(mock) 모드로 화면 흐름 시연</p></div>
+<div class="row"><span>내 역할</span><p>React 19 · TypeScript · TanStack Query · Tailwind · ECharts로 모니터링 화면 개발 (FE 레포 커밋 397건 중 142건, 팀 내 최다). 팀 공용 CI 레포를 만들어 Python·Node 린트·테스트, Docker 빌드 검증, PR 제목 검사 워크플로를 BE·FE가 재사용하도록 구성. gitleaks 시크릿 스캔과 Dependabot 적용</p></div>
+<div class="row"><span>성과</span><p>main 머지부터 배포까지 자동화: self-hosted runner가 이미지를 ECR에 올리고 EKS에 반영. 이미지 태그를 커밋 해시로 고정해 덮어쓰기를 막고, 매니페스트 레포 변경도 자동 적용</p></div>
 </div>
-<div style="display: flex; flex-direction: column; border-top: 1px solid #E3E4E1">
-<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0; border-bottom: 1px solid #E3E4E1"><span style="flex: 0 0 96px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #555B66; padding-top: 3px">흐름</span><p style="flex: 1 1 480px; line-height: 1.7">오류 감지·알림 → 모니터링 트렌드 비교 → 매뉴얼 RAG 기반 조치 우선순위 출력 → 취한 조치를 버튼 한 번으로 보고서화</p></div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0; border-bottom: 1px solid #E3E4E1"><span style="flex: 0 0 96px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #555B66; padding-top: 3px">설계 조건</span><p style="flex: 1 1 480px; line-height: 1.7">공장 폐쇄망에서 동작해야 하며, 회전기계 외 다른 산업 설비로 확장 가능한 구조</p></div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0; border-bottom: 1px solid #E3E4E1"><span style="flex: 0 0 96px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #555B66; padding-top: 3px">내 역할</span><p style="flex: 1 1 480px; line-height: 1.7">React · Vite · TypeScript 프론트엔드 구축. GitHub Actions CI/CD와 AWS ECS · ECR 배포 구성. SonarQube Cloud · gitleaks(pre-commit) · Trivy · Dependabot으로 품질·보안 검사를 파이프라인에 포함. Jira로 6인 협업 관리</p></div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0"><span style="flex: 0 0 96px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #555B66; padding-top: 3px">성과</span><p style="flex: 1 1 480px; line-height: 1.7"><span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[결과·수치 — 예: 배포 시간, 탐지 정확도, 보고서 작성 시간]</span></p></div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
-<span style="padding: 4px 10px; border-radius: 999px; background: #EEF2FD; color: #1A3FAE">RAG</span><span style="padding: 4px 10px; border-radius: 999px; background: #EEF2FD; color: #1A3FAE">FastAPI</span><span style="padding: 4px 10px; border-radius: 999px; background: #EEF2FD; color: #1A3FAE">React</span><span style="padding: 4px 10px; border-radius: 999px; background: #EEF2FD; color: #1A3FAE">TypeScript</span><span style="padding: 4px 10px; border-radius: 999px; background: #EEF2FD; color: #1A3FAE">Docker</span><span style="padding: 4px 10px; border-radius: 999px; background: #EEF2FD; color: #1A3FAE">GitHub Actions</span><span style="padding: 4px 10px; border-radius: 999px; background: #EEF2FD; color: #1A3FAE">AWS ECS · ECR</span><span style="padding: 4px 10px; border-radius: 999px; background: #EEF2FD; color: #1A3FAE">SonarQube</span>
-</div>
+<div class="chips"><span>React</span><span>TypeScript</span><span>TanStack Query</span><span>ECharts</span><span>RAG</span><span>Docker</span><span>GitHub Actions</span><span>AWS EKS · ECR</span><span>Kubernetes</span></div>
 </article>
 
-<article style="background: #FFFFFF; border: 1px solid #E3E4E1; border-radius: 16px; padding: 40px; display: flex; flex-direction: column; gap: 24px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: #555B66">
-<span style="font-family: 'IBM Plex Mono', monospace; color: #1F4FD8">02</span>
-<span>연구 · 논문 공동 저자</span><span>한국정보기술학회 우수논문상</span>
-<span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[기간]</span>
+<article class="card">
+<div class="meta"><span class="mono no">02</span><span>연구 · 논문 공동 저자</span><span>한국정보기술학회 우수논문상</span><span>2025.03 – 2025.06</span></div>
+<div>
+<h3>MCP Assistant — MCP 기반 PC용 개인 음성 비서</h3>
+<p class="lead">"카카오톡 실행해 줘", "카페 음악 재생해 줘" 같은 명령을 LLM이 실행 계획으로 바꾸고, MCP 서버가 실제 Windows 작업을 수행하는 데스크톱 비서</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<h3 style="font-size: 1.625rem; font-weight: 700">MCP 기반 개인 음성 비서</h3>
-<p style="font-size: 1.0625rem; line-height: 1.7; color: #4B515C">음성 명령을 MCP(Model Context Protocol) 도구 호출로 연결해 개인 작업을 처리하는 음성 비서 시스템</p>
+<div class="rows">
+<div class="row"><span>구조</span><p>FastAPI + AutoGen 에이전트 백엔드가 실행 계획을 세워 MCP 서버 도구를 호출하고, 진행 상황은 SSE로 클라이언트에 전달. 외부 MCP 서버를 앱에서 추가·삭제 가능</p></div>
+<div class="row"><span>개선</span><p>후속 개발에서 의도 분석과 실행 계획을 하나의 LLM이 맡도록 구조를 바꿔 명령당 LLM 호출 3회 → 1회. 클라이언트를 Electron · React에서 Tauri · Next.js로 전환</p></div>
+<div class="row"><span>내 역할</span><p>MCP 서버와 AI 에이전트 개발, 논문 작성</p></div>
+<div class="row"><span>성과</span><p>「MCP 기반 PC용 개인 음성 비서 시스템 구축 방안」으로 한국정보기술학회 2025 하계종합학술대회 대학생논문경진대회 우수논문상</p></div>
 </div>
-<div style="display: flex; flex-direction: column; border-top: 1px solid #E3E4E1">
-<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0; border-bottom: 1px solid #E3E4E1"><span style="flex: 0 0 96px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #555B66; padding-top: 3px">구조</span><p style="flex: 1 1 480px; line-height: 1.7">Electron 클라이언트와 상주 데몬 프로세스를 분리해 UI와 에이전트 실행을 독립적으로 운영</p></div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0; border-bottom: 1px solid #E3E4E1"><span style="flex: 0 0 96px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #555B66; padding-top: 3px">성과</span><p style="flex: 1 1 480px; line-height: 1.7">한국정보기술학회 대학생 논문 경진대회 우수논문상 — <span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[논문 제목]</span></p></div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0"><span style="flex: 0 0 96px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #555B66; padding-top: 3px">내 역할</span><p style="flex: 1 1 480px; line-height: 1.7"><span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[담당 범위 — 예: MCP 서버 설계, 데몬 구현, 논문 집필]</span></p></div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
-<span style="padding: 4px 10px; border-radius: 999px; background: #EEF2FD; color: #1A3FAE">MCP</span><span style="padding: 4px 10px; border-radius: 999px; background: #EEF2FD; color: #1A3FAE">Electron</span><span style="padding: 4px 10px; border-radius: 999px; background: #FFF1C2; color: #6B4E00">[STT · LLM 스택]</span>
-</div>
+<div class="chips"><span>MCP</span><span>AutoGen</span><span>FastAPI</span><span>Gemini</span><span>Next.js</span><span>Tauri</span><span>Electron</span></div>
+<div class="links"><a href="https://github.com/InwooLeeme/mcp-assistant">소스 코드</a><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288718">논문 (DBpia)</a></div>
 </article>
 
-<article style="background: #FFFFFF; border: 1px solid #E3E4E1; border-radius: 16px; padding: 40px; display: flex; flex-direction: column; gap: 24px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; color: #555B66">
-<span style="font-family: 'IBM Plex Mono', monospace; color: #1F4FD8">03</span>
-<span>사이드 프로젝트 · 공동 개발</span>
-<span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[기간]</span>
+<article class="card">
+<div class="meta"><span class="mono no">03</span><span>SKALA 4기 · 출제자</span><span>2026</span></div>
+<div>
+<h3>SKOJ — SKALA Online Judge</h3>
+<p class="lead">SKALA 교육생을 위한 알고리즘 문제 풀이·자동 채점 사이트. 대회 출제·운영 경험을 동료 교육생의 코딩테스트 학습 도구로 옮겼습니다.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<h3 style="font-size: 1.625rem; font-weight: 700">SKOJ — SKALA Online Judge</h3>
-<p style="font-size: 1.0625rem; line-height: 1.7; color: #4B515C">SKALA 교육생 전용 온라인 채점 플랫폼. 대회 출제·운영 경험을 동료 교육생의 코딩테스트 학습 도구로 옮겼습니다.</p>
+<div class="rows">
+<div class="row"><span>핵심 기능</span><p>코딩테스트 빈출 기초 알고리즘 유형 문제, 제출 코드 자동 채점, 과제·대회 운영과 순위표, 승급전 시스템, 기초 알고리즘 가이드</p></div>
+<div class="row"><span>내 역할</span><p>약 350문제 출제 — 문제 기획, 지문 작성, 정답 코드 구현, 테스트 데이터 제작, 검수</p></div>
+<div class="row"><span>운영</span><p>DMOJ 기반 Django 웹과 채점기를 Docker Compose로 구성해 skoj.site에서 운영</p></div>
 </div>
-<div style="display: flex; flex-direction: column; border-top: 1px solid #E3E4E1">
-<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0; border-bottom: 1px solid #E3E4E1"><span style="flex: 0 0 96px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #555B66; padding-top: 3px">핵심 기능</span><p style="flex: 1 1 480px; line-height: 1.7">코딩테스트 빈출 기초 알고리즘 유형 문제, 순위 추적과 승급전 시스템, 기초 알고리즘 가이드</p></div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0; border-bottom: 1px solid #E3E4E1"><span style="flex: 0 0 96px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #555B66; padding-top: 3px">내 역할</span><p style="flex: 1 1 480px; line-height: 1.7"><span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[담당 범위 — 예: 문제 출제, 채점 서버, 승급전 로직]</span></p></div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0"><span style="flex: 0 0 96px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #555B66; padding-top: 3px">성과</span><p style="flex: 1 1 480px; line-height: 1.7"><span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[사용자 수 · 제출 수 · 문제 수]</span></p></div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
-<span style="padding: 4px 10px; border-radius: 999px; background: #FFF1C2; color: #6B4E00">[기술 스택]</span>
-</div>
+<div class="chips"><span>DMOJ</span><span>Django</span><span>MariaDB</span><span>Redis · Celery</span><span>Docker Compose</span></div>
+<div class="links"><a href="https://skoj.site/">skoj.site</a><a href="https://github.com/SKOJ-TEAM/SKOJ">소스 코드</a></div>
 </article>
 </section>
 
 <section style="display: flex; flex-direction: column; gap: 24px">
-<h2 style="font-size: 1.5rem; font-weight: 700">그 외 작업</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
-<div style="flex: 1 1 300px; border: 1px solid #E3E4E1; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><p style="font-weight: 600">블로그 AI 리뷰 패널</p><p style="font-size: 15px; line-height: 1.7; color: #4B515C">LangGraph 4-에이전트(복잡도 검증 · 엣지 케이스 탐색 · 구현 리뷰 · 설명 품질 평가)가 AtCoder 풀이 글에 자동으로 리뷰 코멘트를 남기는 시스템</p></div>
-<div style="flex: 1 1 300px; border: 1px solid #E3E4E1; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><p style="font-weight: 600">NASDAQ 패턴 분석 차트</p><p style="font-size: 15px; line-height: 1.7; color: #4B515C">React · FastAPI · SQLite로 만든 NASDAQ 과거 데이터 패턴 분석 차트</p></div>
-<div style="flex: 1 1 300px; border: 1px solid #E3E4E1; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><p style="font-weight: 600">대회 문제 테스트 인프라</p><p style="font-size: 15px; line-height: 1.7; color: #4B515C">Codeforces Polygon에서 제너레이터 · 밸리데이터 · 브루트포스 · 스트레스 테스트를 갖춘 출제용 검증 환경 구축</p></div>
+<h2>그 외 작업</h2>
+<div class="mini">
+<div><b>분자 독성 예측</b><p>6인 팀 프로젝트 모델링 담당. 분자 골격 기준으로 학습·검증 데이터를 나눠 누수를 점검하고, Random Forest · ExtraTrees 앙상블로 F1 0.8483</p></div>
+<div><b>JBNUPC 출제·운영</b><p>2024–2026 전북대 프로그래밍 경진대회 출제. 2026년에는 대회 출제와 운영을 맡음 (ALPS · SW중심대학사업단 TA)</p></div>
+<div><b>NASDAQ 패턴 차트</b><p>나스닥 주가 데이터 차트 시각화. React 기반 프론트엔드·UI 개발 담당 (React · FastAPI · SQLite)</p></div>
 </div>
 </section>
 
 <section id="stack" style="display: flex; flex-direction: column; gap: 24px">
-<h2 style="font-size: 1.5rem; font-weight: 700">기술</h2>
+<h2>기술</h2>
 <div style="overflow-x: auto; border: 1px solid #E3E4E1; border-radius: 12px; background: #FFFFFF">
-<table style="width: 100%; border-collapse: collapse; font-size: 15px">
+<table>
 <tbody>
-<tr style="border-bottom: 1px solid #E3E4E1"><th scope="row" style="text-align: left; padding: 16px 24px; width: 140px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 500; color: #555B66">AI AGENT</th><td style="padding: 16px 24px">LangGraph, MCP, RAG</td></tr>
-<tr style="border-bottom: 1px solid #E3E4E1"><th scope="row" style="text-align: left; padding: 16px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 500; color: #555B66">BACKEND</th><td style="padding: 16px 24px">Python, FastAPI</td></tr>
-<tr style="border-bottom: 1px solid #E3E4E1"><th scope="row" style="text-align: left; padding: 16px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 500; color: #555B66">FRONTEND</th><td style="padding: 16px 24px">TypeScript, React, Next.js, Vite, Electron</td></tr>
-<tr style="border-bottom: 1px solid #E3E4E1"><th scope="row" style="text-align: left; padding: 16px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 500; color: #555B66">DEVOPS</th><td style="padding: 16px 24px">Docker, Docker Compose, GitHub Actions, AWS ECS · ECR, SonarQube, Trivy</td></tr>
-<tr><th scope="row" style="text-align: left; padding: 16px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 500; color: #555B66">ALGORITHM</th><td style="padding: 16px 24px">C++ (자체 템플릿 라이브러리 운용)</td></tr>
+<tr><th scope="row">AI AGENT</th><td>MCP, LangGraph, AutoGen, RAG, Whisper</td></tr>
+<tr><th scope="row">BACKEND</th><td>Python, FastAPI, Spring</td></tr>
+<tr><th scope="row">FRONTEND</th><td>TypeScript, React, Next.js, Vue, Tauri, Electron</td></tr>
+<tr><th scope="row">DATA</th><td>PostgreSQL, SQLite, scikit-learn, XGBoost, LightGBM</td></tr>
+<tr><th scope="row">DEVOPS</th><td>Docker, GitHub Actions, AWS EKS · ECR, Kubernetes, Argo CD, gitleaks</td></tr>
+<tr><th scope="row">ALGORITHM</th><td>C++ (자체 템플릿 라이브러리 운용)</td></tr>
 </tbody>
 </table>
 </div>
@@ -157,28 +163,32 @@ h1,h2,h3,p,ul{margin:0}
 
 <section id="profile" style="display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 16px">
-<h2 style="font-size: 1.5rem; font-weight: 700">학력 · 교육</h2>
-<div style="display: flex; flex-direction: column; gap: 4px"><p style="font-weight: 600">전북대학교 소프트웨어공학과</p><p style="font-size: 15px; color: #555B66">2019.03 – 2026.08 졸업</p></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><p style="font-weight: 600"><span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[교육 과정명]</span></p><p style="font-size: 15px; color: #555B66"><span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[기간]</span></p></div>
+<h2>학력 · 교육</h2>
+<div class="list">
+<p><span class="d">2019.03 – 2026.08</span>전북대학교 소프트웨어공학과 졸업</p>
+<p><span class="d">2026.07 – 2026.12</span>SK SKALA 4기 (수료 예정)</p>
+<p><span class="d">2024.03 – 2025.12</span>ALPS 알고리즘 동아리</p>
+</div>
 </div>
 <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 16px">
-<h2 style="font-size: 1.5rem; font-weight: 700">수상 · 자격</h2>
-<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.6">
-<p>한국정보기술학회 대학생 논문 경진대회 우수논문상</p>
-<p>ICPC <span style="background: #FFF1C2; color: #6B4E00; padding: 0 6px; border-radius: 4px">[수상 내역·연도]</span></p>
-<p>정보처리기사 <span style="color: #555B66">2025.12</span></p>
-<p>ADsP <span style="color: #555B66">2026.03</span></p>
-<p>한국사능력검정시험 1급 <span style="color: #555B66">2025.10</span></p>
+<h2>수상 · 자격</h2>
+<div class="list">
+<p><span class="d">2025.10</span>전북대 ICPC 경시대회 금상</p>
+<p><span class="d">2025.06</span>한국정보기술학회 대학생논문경진대회 우수논문상</p>
+<p><span class="d">2024.11</span>전북대 ICPC 경시대회 금상</p>
+<p><span class="d">2024.10</span>제7회 SW프로그래밍 경진대회(호남·제주권) 장려상</p>
+<p><span class="d">2026.03</span>데이터분석 준전문가 (ADsP)</p>
+<p><span class="d">2025.12</span>정보처리기사</p>
+<p><span class="d">2025.10</span>한국사능력검정시험 1급</p>
 </div>
 </div>
 </section>
 
 <footer style="border-top: 1px solid #E3E4E1; padding-top: 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center">
 <p style="font-size: 1.25rem; font-weight: 600">부스에서 나눈 이야기, 이어서 하고 싶습니다.</p>
-<a href="mailto:you@example.com" style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: #1F4FD8">[이메일 주소]</a>
+<a class="mono" href="https://github.com/InwooLeeme" style="font-size: 15px; color: #1F4FD8">github.com/InwooLeeme</a>
 </footer>
 
-</div>
 </div>
 </body>
 </html>
